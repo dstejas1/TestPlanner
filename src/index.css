@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  @apply bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-200;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.stepper-active {
+  color: #1e293b;
+  font-weight: 600;
+}
+.stepper-inactive {
+  color: #94a3b8;
+}
